@@ -1,0 +1,15 @@
+[project]
+name = "todo-evolution"
+version = "0.1.0"
+description = "Todo Evolution - Phase I: In-Memory Python Console Todo Application"
+authors = [
+    {name = "TODO_Alex Developer", email = "developer@example.com"}
+]
+dependencies = []
+requires-python = ">=3.13"
+
+[dependency-groups]
+dev = []
+
+[project.scripts]
+todo-app = "todo_app.main:main"
